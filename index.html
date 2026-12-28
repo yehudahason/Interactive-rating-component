@@ -3,82 +3,81 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- displays site properly based on user's device -->
-
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="./images/favicon-32x32.png"
-    />
-
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
     <title>Frontend Mentor | Interactive rating component</title>
-
     <link rel="stylesheet" href="./css/style.css" />
     <script src="./js/script.js" defer></script>
   </head>
   <body>
     <main class="main">
-      <section class="card rating-state">
-        <div class="flex-container">
-          <div class="icon-container active">
-            <img src="./images/icon-star.svg" alt="Star icon" />
-          </div>
-          <div class="icon-container">
-            <img src="./images/icon-star.svg" alt="Star icon" />
-          </div>
-          <div class="icon-container">
-            <img src="./images/icon-star.svg" alt="Star icon" />
-          </div>
-          <div class="icon-container">
-            <img src="./images/icon-star.svg" alt="Star icon" />
-          </div>
-          <div class="icon-container">
-            <img src="./images/icon-star.svg" alt="Star icon" />
-          </div>
+      <form class="card rating-state" aria-labelledby="rating-heading" novalidate>
+        <div class="icon-container">
+          <img src="./images/icon-star.svg" alt="" width="17" height="16" />
         </div>
 
-        <h1 class="heading-1">How did we do?</h1>
-        <p class="text">
-          Please let us know how we did with your support request. All feedback
-          is appreciated to help us improve our offering!
-        </p>
-        <div class="rating-buttons-container">
-          <input type="button" value="1" class="rating-button btn1" />
-          <input type="button" value="2" class="rating-button btn2" />
-          <input type="button" value="3" class="rating-button btn3" />
-          <input type="button" value="4" class="rating-button btn4" />
-          <input type="button" value="5" class="rating-button btn5" />
+        <div class="rating-content">
+          <h1 id="rating-heading" class="heading-1">How did we do?</h1>
+          <p class="text">
+            Please let us know how we did with your support request. All feedback
+            is appreciated to help us improve our offering!
+          </p>
+
+          <fieldset class="rating-group">
+            <legend class="visually-hidden">Rate your experience, from 1 to 5</legend>
+            <div class="rating-buttons-container">
+              <label class="rating-option">
+                <input type="radio" name="rating" value="1" class="rating-button" aria-label="1 out of 5" required />
+                <span class="rating-number">1</span>
+              </label>
+              <label class="rating-option">
+                <input type="radio" name="rating" value="2" class="rating-button" aria-label="2 out of 5" required />
+                <span class="rating-number">2</span>
+              </label>
+              <label class="rating-option">
+                <input type="radio" name="rating" value="3" class="rating-button" aria-label="3 out of 5" required />
+                <span class="rating-number">3</span>
+              </label>
+              <label class="rating-option">
+                <input type="radio" name="rating" value="4" class="rating-button" aria-label="4 out of 5" required />
+                <span class="rating-number">4</span>
+              </label>
+              <label class="rating-option">
+                <input type="radio" name="rating" value="5" class="rating-button" aria-label="5 out of 5" required />
+                <span class="rating-number">5</span>
+              </label>
+            </div>
+            <p id="rating-error" class="rating-error" role="alert"></p>
+          </fieldset>
         </div>
-        <button class="submit-button">Submit</button>
-      </section>
-      <section class="card thank-you-state">
+
+        <button type="submit" class="submit-button">Submit</button>
+      </form>
+
+      <section class="card thank-you-state" aria-labelledby="thank-you-heading" aria-describedby="selected-summary thank-you-message" tabindex="-1" hidden>
         <img
           src="./images/illustration-thank-you.svg"
-          alt="Thank you illustration"
+          alt=""
+          width="162"
+          height="108"
           class="thank-you-illustration"
         />
-        <div class="selected-rating-container">
+        <p id="selected-summary" class="selected-rating-container">
           You selected <span class="selected-rating"></span> out of 5
-        </div>
-        <h1 class="heading-1">Thank you!</h1>
-        <p class="text">
-          We appreciate you taking the time to give a rating. If you ever need
-          more support, don’t hesitate to get in touch!
         </p>
+        <div class="message-content">
+          <h1 id="thank-you-heading" class="heading-1">Thank you!</h1>
+          <p id="thank-you-message" class="text">
+            We appreciate you taking the time to give a rating. If you ever need
+            more support, don’t hesitate to get in touch!
+          </p>
+        </div>
       </section>
     </main>
     <footer class="attribution">
-      <span class="separator" aria-hidden="true"> • </span>
+      <span class="separator" aria-hidden="true">•</span>
       Coded by
-      <a
-        href="https://www.frontendmentor.io/profile/yehudahason"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        @Yehuda Hason
-      </a>
-      <span class="year" aria-hidden="true"> 2026 </span>
+      <a href="https://www.frontendmentor.io/profile/yehudahason" target="_blank" rel="noopener noreferrer">@Yehuda Hason<span class="visually-hidden"> (opens in a new tab)</span></a>
+      <span class="year">2026</span>
     </footer>
   </body>
 </html>
