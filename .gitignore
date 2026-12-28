@@ -3,6 +3,11 @@
 *.fig
 *.xd
 
+# Local Frontend Mentor design references
+/design/
+/figma/
+/style-guide.md
+
 # Dependencies
 /node_modules
 /.pnp
