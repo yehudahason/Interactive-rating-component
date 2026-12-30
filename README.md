@@ -81,11 +81,10 @@ See [the testing guide](./tests/README.md) for the full visual, keyboard, and ma
 └── tests/             # Automated tests and manual verification guide
 ```
 
-## Author
-
-Developed by **Yehuda Hason**.
-
-- [GitHub](https://github.com/yehudahason)
-- [Frontend Mentor](https://www.frontendmentor.io/profile/yehudahason)
+## Acknowledgments
 
 Design challenge provided by [Frontend Mentor](https://www.frontendmentor.io/). ChatGPT was used to assist with design alignment, accessibility improvements, and regression testing.
+
+## Author
+
+Coded by [Yehuda Hason](https://github.com/yehudahason).
